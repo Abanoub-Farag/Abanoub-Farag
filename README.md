@@ -1,11 +1,6 @@
 # Abanoub Farag
 
-I enjoy understanding how backend systems work internally and building reliable APIs with clean architecture, secure authentication, and efficient data access.
-
-## Tech Stack
-* Java
-* Spring Boot
-* PostgreSQL
+I build backend systems!
 
 ## Featured Projects
 
